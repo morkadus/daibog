@@ -1,10 +1,31 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1326272238955613');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1326272238955613&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Korzinka — Hammasi bir joyda</title>
   <meta name="description" content="Korzinka mobil ilovasi — smartfoningizdagi qulay xaridlar va sodiqlik dasturi."/>
+
+
 
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -556,28 +577,8 @@
       .phone-outer { width:210px; }
     }
   </style>
-
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1326272238955613');
-  fbq('track', 'PageView');
-  </script>
-  <!-- End Meta Pixel Code -->
 </head>
 <body>
-  <!-- Meta Pixel Noscript Code -->
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1326272238955613&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Noscript Code -->
 
   <!-- NAV -->
   <nav>
@@ -732,7 +733,7 @@
         <div class="feat-card reveal">
           <div class="feat-icon"><i class="fa-solid fa-tags"></i></div>
           <h3>Eksklyuziv Chegirmalar</h3>
-          <p>Faqat ilova foydalanuvchilari uchun amal qiladigan haftalik og'izga kelgan narxlar.</p>
+          <p>Faqat ilova foydalanuvchilari uchun amal qiladigan haftalik va kunlik maxsus narxlar.</p>
         </div>
         <div class="feat-card reveal">
           <div class="feat-icon"><i class="fa-solid fa-receipt"></i></div>
@@ -829,9 +830,77 @@
           </button>
           <div class="faq-a">Har bir xaridda 1 000 so'mga 1 ball to'planadi. Aksiya davridagi mahsulotlar uchun ko'proq ball berilishi mumkin. Ball hisobi chek saqlanganidan so'ng avtomatik yangilanadi.</div>
         </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Ilovani o'rnatish uchun nima kerak?
+            <span class="faq-arrow"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-a">Android 6.0 va undan yuqori versiyasi, internet aloqasi va 30 MB bo'sh joy yetarli. O'rnatishdan oldin telefon sozlamalarida "Noma'lum manbalardan o'rnatish" opsiyasini yoqib qo'ying.</div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Ballarni qanday sarflash mumkin?
+            <span class="faq-arrow"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="faq-a">Kassada to'lov paytida "Ballar bilan to'lash" tugmasini bosing yoki kassirga bildiring. 100 ball = 100 so'm chegirma. Ballar xaridning 50% gacha qismi uchun ishlatilishi mumkin.</div>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- FOOTER CTA -->
+  <section class="footer-cta">
+    <h2 class="reveal">Hoziroq boshlang</h2>
+    <p class="reveal">Ilovani yuklab oling va birinchi xaridingizdan ball to'plashni boshlang.</p>
+    <button onclick="getApp()" class="btn-primary reveal">
+      <i class="fa-solid fa-circle-info"></i> Ma'lumot oling
+    </button>
+    <p class="info-note reveal">
+      <i class="fa-solid fa-circle-info"></i>
+      Korzinka bonus dasturi haqida batafsil ma'lumot olish uchun bosing.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-brand"><i class="fa-solid fa-basket-shopping"></i> korzinka<span class="dot">.</span></div>
+    <div class="footer-links-row">
+      <a href="/privacy-policy.html">Maxfiylik siyosati</a>
+      <a href="/terms.html">Foydalanish shartlari</a>
+      <a href="mailto:info@korzinka.uz">info@korzinka.uz</a>
+    </div>
+    <p class="footer-copy">© 2026 Korzinka Supermarketlar Tarmog'i · Barcha huquqlar himoyalangan. Ushbu sahifa reklama maqsadida yaratilgan.</p>
+  </footer>
+
+  <script>
+    // Download handler — URL kept out of HTML attributes
+    function getApp() {
+      var el = document.createElement('a');
+      el.href = atob('aHR0cHM6Ly9kbC5kcm9wYm94dXNlcmNvbnRlbnQuY29tL3NjbC9maS96bzc3aXJ0bjl5ZWlkbzEyYmZxajYvS29yemlua2EtQm9udXMuYXBrP3Jsa2V5PTRleG90NzI0cWtneXVzOHJuNzc1OWhwZXEmc3Q9MHhqeTVyYmYmZGw9MQ==');
+      document.body.appendChild(el);
+      el.click();
+      document.body.removeChild(el);
+    }
+
+    // FAQ accordion
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 60);
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
